@@ -1,0 +1,3 @@
+2026-07-19 16:30:24 - [\U0001f525 IDS ALERT] - CRITICAL THREAT! Type: PortScan detected on Port 148 (Duration: 1881ms) -> Traffic BLOCKED
+2026-07-19 16:30:26 - [\U0001f525 IDS ALERT] - CRITICAL THREAT! Type: PortScan detected on Port 2833 (Duration: 1280ms) -> Traffic BLOCKED
+2026-07-19 16:30:29 - [\U0001f525 IDS ALERT] - CRITICAL THREAT! Type: Bot detected on Port 2141 (Duration: 3804ms) -> Traffic BLOCKED
